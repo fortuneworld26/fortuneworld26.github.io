@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Datenschutzerklärung - Fortune World</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; line-height: 1.6; color: #333; }
+        h1, h2 { color: #111; }
+    </style>
+</head>
+<body>
+    <h1>Datenschutzerklärung</h1>
+    
+    <h2>1. Datenschutz auf einen Blick</h2>
+    <p>Die Nutzung unserer App „Fortune World“ ist grundsätzlich ohne Angabe personenbezogener Daten möglich. Bei der Nutzung werden erforderliche Daten wie Standortdaten, Firebase-Nutzerdaten und Werbe-IDs verarbeitet.</p>
+    
+    <h2>2. Verantwortlicher</h2>
+    <p>Karol Kluba<br>Einzelunternehmen<br>Füeßlgasse 1<br>94522 Wallersdorf<br>E-Mail: karol@fortune-world.de</p>
+    
+    <h2>3. Datenerfassung in der App</h2>
+    <p><strong>Standortdaten:</strong> Die App greift auf GPS-Daten zu, um spielbezogene Funktionen in Ihrer Umgebung bereitzustellen.</p>
+    <p><strong>Firebase:</strong> Nutzen wir zur Speicherung von Spielständen (Google Ireland Limited).</p>
+    <p><strong>Werbung:</strong> Einbindung von Netzwerken und Offerwalls, welche Werbe-IDs verarbeiten.</p>
+    
+    <h2>4. Ihre Rechte</h2>
+    <p>Sie haben jederzeit das Recht auf Auskunft, Berichtigung und Löschung Ihrer Daten.</p>
+</body>
+</html>
